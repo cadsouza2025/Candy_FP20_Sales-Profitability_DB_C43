@@ -6,6 +6,8 @@ A two-page Power BI report built for the **FP20 Analytics x ZoomCharts Challenge
 
 > **Author:** Candy Angeleye Dsouza | [LinkedIn](https://www.linkedin.com/in/candy-angeleye-dsouza-22617a405/)
 
+> [Challenge Post Link](https://lnkd.in/p/dSA9iCm4)
+
 Page 1: WHAT COMES BACK | Returns Overview
 <img width="1649" height="923" alt="image" src="https://github.com/user-attachments/assets/21f6fca0-da05-49bc-889b-e28f1803ebe6" />
 
